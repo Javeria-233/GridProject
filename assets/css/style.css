@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* NAV */
+nav {
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* SECTION 1 */
+.main {
+  width: 100%;
+  min-height: 80vh;
+  background: url("../media/section1.jpg") center/cover no-repeat;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.Ptext {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.text {
+  max-width: 400px;
+  color: white;
+  padding: 1rem;
+  background: red;
+  border-radius: 6px;
+}
+
+.text h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+.text button {
+  padding: 0.5rem 1rem;
+  color: white;
+  background: red;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+/* CARDS */
+.div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.divs {
+  background: white;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 8px;
+}
+.divs i {
+  font-size: 30px;
+  color: red;
+  margin-bottom: 0.5rem;
+}
+
+/* SECTION 2 */
+.outer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.innerr {
+  display: grid;
+  grid-template-columns: 50px auto;
+  gap: 1rem;
+}
+
+.parentimg {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.inner2,
+.inner3 {
+  height: 300px;
+  border-radius: 6px;
+  background-position: center;
+  background-size: cover;
+}
+.inner2 {
+  background-image: url("../media/macbook-air-on-desk.jpg");
+}
+.inner3 {
+  background-image: url("../media/inner3.jpg");
+}
+
+/* SECTION 3 */
+.kidd {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  padding: 1rem;
+}
+.kidd > div {
+  height: 200px;
+  border-radius: 6px;
+  background-position: center;
+  background-size: cover;
+}
+.kidss1 { background-image: url("../media/1.avif"); }
+.kidss2 { background-image: url("../media/2.avif"); }
+.kidss3 { background-image: url("../media/3.avif"); }
+.kidss4 { background-image: url("../media/4.avif"); }
+
+/* SECTION 4 */
+.outer2 {
+  width: 100%;
+  padding: 1rem;
+}
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.img {
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+  background: url("../media/mm.webp") center/cover no-repeat;
+}
+
+/* SECTION 5 */
+.mainn {
+  width: 100%;
+  padding: 2rem 1rem;
+  background: azure;
+  text-align: center;
+}
+
+.pimg {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+  margin-top: 1rem;
+}
+
+.pkid {
+  background: lavenderblush;
+  max-width: 350px;
+  width: 100%;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.immgg,
+.immgg2,
+.immgg3 {
+  height: 200px;
+  width: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 6px;
+}
+.immgg { background-image: url("../media/P.avif"); }
+.immgg2 { background-image: url("../media/PP.avif"); }
+.immgg3 { background-image: url("../media/PPp.avif"); }
+
+/* SECTION 6 */
+.outerdiv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  align-items: center;
+  background: blanchedalmond;
+}
+.innerr2 {
+  height: 300px;
+  width: 100%;
+  border-radius: 8px;
+  background: url("../media/images.jpg") center/cover no-repeat;
+}
+
+/* SECTION 7 */
+.imaggee {
+  padding: 1rem 0;
+}
+.bg {
+  height: 200px;
+  background: url("../media/downtown-toronto.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+}
+.bgt {
+  font-size: 1.2rem;
+}
+.bgb button a {
+  text-decoration: none;
+  color: black;
+}
+
+/* 📱 MEDIA QUERIES */
+@media (max-width: 1024px) {
+  .outer {
+    grid-template-columns: 1fr;
+  }
+  .outerdiv {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .text {
+    max-width: 100%;
+  }
+  .pimg {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .divs {
+    padding: 0.8rem;
+  }
+  .text h1 {
+    font-size: 1.4rem;
+  }
+  .kidd > div {
+    height: 150px;
+  }
+  .innerr2 {
+    height: 220px;
+  }
+}
